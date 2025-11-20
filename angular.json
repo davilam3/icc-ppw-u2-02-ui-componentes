@@ -27,6 +27,7 @@
           },
           "configurations": {
             "production": {
+              
               "budgets": [
                 {
                   "type": "initial",
@@ -39,7 +40,9 @@
                   "maximumError": "8kB"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "baseHref": "/icc-ppw-u2-02-ui-componentes/",
+              "deployUrl": "/icc-ppw-u2-02-ui-componentes/"
             },
             "development": {
               "optimization": false,
@@ -81,5 +84,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "6d6392dc-13a2-4b2a-ae4f-6f221ab1bffa"
   }
 }
